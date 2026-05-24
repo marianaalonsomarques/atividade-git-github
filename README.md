@@ -34,3 +34,17 @@ Katherine contribuiu para o desenvolvimento do programa do ônibus Espacial e do
 
 **Contribuição para o STEM e para as Novas Gerações**
 Após sua aposentadoria da NASA, em 1986, Katherine Johnson não se afastou do universo científico. Ela dedicou parte significativa de seus anos seguintes a participar de conferências e eventos educacionais, nos quais incentivava jovens a seguirem carreiras nas áreas de STEM (Ciência, Tecnologia, Engenharia e Matemática). Para Johnson, o engajamento com a educação não era apenas um compromisso social, mas uma extensão natural de sua própria trajetória, marcada pelo incentivo e apoio de professores e mentores que acreditaram em seu potencial.
+
+## O que aprendi sobre Git e GitHub
+
+- git config --global user.name "Nome da Pessoa" -> para configurar o nome do usuário que vai fazer as alterações 
+- git config --global user.email "seuemail@gmail.com" -> para configurar o email do usuário que vai fazer as alterações 
+- mkdir nome-da-pasta -> para criar uma pasta
+- cd -> para se locomover entre as pastas
+- touch nome-do-arquivo -> para criar um arquivo
+- git init -> para inicializar um repositório Git em uma pasta
+- git add nome-do-arquivo -> para adicionar arquivos a área de stage
+- git status -> para mostrar os status atual dos arquivos 
+- git commit -m "mensagem" -> para criar um commit
+- git remote add origin nome-da-branch -> para criar a conexão entre seu repositório local com o repositório remoto no GitHub
+- git push -u origin main -> para enviar a branch principal do repositório local para o repositório remoto no GitHub
