@@ -63,3 +63,7 @@ Após sua aposentadoria da NASA, em 1986, Katherine Johnson não se afastou do u
 - git commit -m "mensagem" -> para criar um commit
 - git remote add origin nome-da-branch -> para criar a conexão entre seu repositório local com o repositório remoto no GitHub
 - git push -u origin main -> para enviar a branch principal do repositório local para o repositório remoto no GitHub
+- git checkout -b nome-do-branch - > para criar e entrar na branch 
+- Pull Request no GitHub -> para dar merge na main no GitHub
+- git checkout nome-da-branch -> para trocar de branch
+- git pull origin main -> para baixar as atualizações do repositório remoto para o repositório local 
